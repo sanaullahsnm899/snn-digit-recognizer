@@ -1,0 +1,7 @@
+torch
+torchvision
+spikingjelly
+PyQt5
+pillow
+numpy
+opencv-python-headless
